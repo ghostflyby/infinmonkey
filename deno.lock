@@ -5,6 +5,7 @@
     "jsr:@std/internal@^1.0.12": "1.0.14",
     "jsr:@std/internal@^1.0.14": "1.0.14",
     "jsr:@std/path@^1.1.6": "1.1.6",
+    "npm:@bjorn3/browser_wasi_shim@0.4.2": "0.4.2",
     "npm:@deno/vite-plugin@2.0.4": "2.0.4_vite@8.3.4",
     "npm:@typescript/typescript-wasip1-wasm@7.1.2": "7.1.2",
     "npm:monaco-editor@0.57.0": "0.57.0",
@@ -46,6 +47,9 @@
     },
     "@babel/runtime@8.0.0": {
       "integrity": "sha512-sL6cvO2IfkSu/iU+zs2S/w01B7A8V7suXSIKEN4hPFFdZoiPGxrj5pAG0lCaqLWiEIrjKzdznIWuaLcxPR53qw=="
+    },
+    "@bjorn3/browser_wasi_shim@0.4.2": {
+      "integrity": "sha512-/iHkCVUG3VbcbmEHn5iIUpIrh7a7WPiwZ3sHy4HZKZzBdSadwdddYDZAII2zBvQYV0Lfi8naZngPCN7WPHI/hA=="
     },
     "@deno/vite-plugin@2.0.4_vite@8.3.4": {
       "integrity": "sha512-v9bm0NJx0SVPAyUeUi+iMXCByFIkaTtpWbGXwuNdDwfIdwHOVqe6sZz2wvWwulZqpA4QeGnxlJAkC4sZfoHCfQ==",
@@ -2115,6 +2119,7 @@
     "dependencies": [
       "jsr:@std/assert@^1.0.19",
       "jsr:@std/path@^1.1.6",
+      "npm:@bjorn3/browser_wasi_shim@0.4.2",
       "npm:@deno/vite-plugin@2.0.4",
       "npm:@typescript/typescript-wasip1-wasm@7.1.2",
       "npm:monaco-editor@0.57.0",

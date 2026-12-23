@@ -26,6 +26,7 @@
     "monaco-editor": "npm:monaco-editor@0.57.0",
     "typescript": "npm:typescript@6.0.3",
     "typescript7": "npm:typescript@7.1.2",
+    "@bjorn3/browser_wasi_shim": "npm:@bjorn3/browser_wasi_shim@0.4.2",
     "@typescript/typescript-wasip1-wasm": "npm:@typescript/typescript-wasip1-wasm@7.1.2",
     "vite": "npm:vite@8.3.4",
     "@deno/vite-plugin": "npm:@deno/vite-plugin@2.0.4"
