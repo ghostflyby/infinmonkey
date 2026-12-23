@@ -39,7 +39,8 @@ jobs:
 
   native:
     name: Native (Swift package / macOS)
-    runs-on: macos-latest
+    # The .xcproj project format requires Xcode 27; macos-latest still ships Xcode 26.6.
+    runs-on: xcode-27
     steps:
       - uses: actions/checkout@v7
       - uses: denoland/setup-deno@v2
