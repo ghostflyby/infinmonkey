@@ -9,6 +9,7 @@ dist/
 .zcodeignore
 
 # Xcode: personal state and build products
+buildServer.json
 xcuserdata/
 DerivedData/
 build/
