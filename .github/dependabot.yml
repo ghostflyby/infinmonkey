@@ -6,11 +6,15 @@ updates:
     directory: /
     schedule:
       interval: weekly
-    # Keep npm/jsr updates in one PR so only one branch regenerates deno.lock.
+    # Keep routine npm/jsr updates in one PR so one branch regenerates deno.lock.
+    # Major upgrades stay separate and can be handled as dedicated migrations.
     groups:
       js-dependencies:
         patterns:
           - "*"
+        update-types:
+          - "minor"
+          - "patch"
   - package-ecosystem: github-actions
     directory: /
     schedule:
