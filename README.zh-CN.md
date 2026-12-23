@@ -128,7 +128,7 @@ packages/
 `nodeModulesDir: "auto"` 让 Deno 维护一份 gitignored、deno 托管的 `node_modules/` 作为构建工具链的
 安装状态。打包用 Vite（rolldown 内核），配置在根 `vite.config.ts` —— 每个浏览器一次多环境构建
 （`deno run -A npm:vite build --mode <firefox|chrome|safari>`）；Deno 解析（import map、workspace
-成员）由 `unplugin-deno` 提供。升级依赖只需改 `deno.json` 里的版本号。
+成员）由 `@deno/vite-plugin` 提供。升级依赖只需改 `deno.json` 里的版本号。
 
 ## Safari
 

@@ -223,8 +223,9 @@ folders above own their files.
 
 The app/extension source folders are Xcode 26 synchronized groups, and the per-target membership is
 an **exception list**: a file in `Shared (App)` or `Shared (Extension)` compiles only if its name is
-listed in that target's `PBXFileSystemSynchronizedBuildFileExceptionSet` in `project.pbxproj`. Adding
-a Swift file there without updating the list produces "cannot find X in scope" at build time.
+listed in that target's `membership-exceptions` `inclusions` entry for the folder in
+`project.xcproj`. Adding a Swift file there without updating the list produces "cannot find X in
+scope" at build time.
 
 ## Store layout on disk
 
