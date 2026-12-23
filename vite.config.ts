@@ -31,7 +31,7 @@
 // plugin's closeBundle, once, after all environments have written.
 import path from "node:path";
 import { copyFile, mkdir, readdir, readFile, rm, stat, writeFile } from "node:fs/promises";
-import deno from "unplugin-deno/vite";
+import deno from "@deno/vite-plugin";
 import type { EnvironmentOptions, Plugin, UserConfig } from "vite";
 
 const ROOT = new URL(".", import.meta.url).pathname;

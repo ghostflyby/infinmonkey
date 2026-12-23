@@ -146,7 +146,7 @@ type check; see each member's deno.json). Dependency versions are centralized in
 `node_modules/` as install state for the build toolchain. Bundling uses Vite (rolldown core) through
 the root `vite.config.ts` — one multi-environment build per browser
 (`deno run -A npm:vite build --mode <firefox|chrome|safari>`); Deno resolution (import maps,
-workspace members) comes from `unplugin-deno`. Upgrading a dependency is just a version bump in
+workspace members) comes from `@deno/vite-plugin`. Upgrading a dependency is just a version bump in
 `deno.json`.
 
 ## Safari
